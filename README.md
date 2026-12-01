@@ -12,7 +12,7 @@ Incoming Software Engineer at Runpod (January 2027). Finishing my MS in ECE at P
 
 - **[ft-lab](https://github.com/ashwinsreedhar28/ft-lab)**: GRPO fine-tuning toward a code review agent, built eval-first: a 189-task review bench, frontier-model baselines, and 4B/8B LoRA runs written up with their null results.
 - **[shwin-bench](https://github.com/ashwinsreedhar28/shwin-bench)**: SWE-bench-style benchmark from bug fixes in my own repos. 42 validated tasks from fixes newer than any current model's training data, with an old-SWE-bench control set to measure memorization.
-- **[persona-lab](https://github.com/ashwinsreedhar28/persona-lab)**: refusal-direction extraction and weight editing, with public bf16 checkpoints for six models up to 48B and the negative result (GPT-OSS-20B) documented.
+- **[dissident](https://github.com/ashwinsreedhar28/dissident)** (formerly `persona-lab`): bf16 refusal-direction extraction, weight editing, and mechanistic verification across dense, hybrid-attention, post-RMSNorm, and MoE models, with public checkpoints up to 48B. Fixed the GPT-OSS-20B reasoning-channel failure with post-analysis extraction, rollout selection, and biprojection (95/100 → 0/100 JBB `Qwen3Guard-Gen-4B` refusals, 8/50 → 0/50 benign over-refusals, 0.0933 held-out KL).
 
 ### Data
 
