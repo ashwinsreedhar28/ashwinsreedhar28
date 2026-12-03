@@ -1,6 +1,6 @@
 # Hi, I'm Ashwin
 
-Incoming Software Engineer at Runpod (January 2027). Finishing my MS in ECE at Purdue in December. I work on LLM inference, fine-tuning and evals for agents, and data infrastructure.
+I work on LLM inference, fine-tuning and evals for agents, and data infrastructure.
 
 ### Inference and serving
 
@@ -27,6 +27,5 @@ Incoming Software Engineer at Runpod (January 2027). Finishing my MS in ECE at P
 
 Python · TypeScript · SQL · PyTorch · vLLM · TRL · Spark · Delta Lake · Snowflake · dbt · Docker · Kubernetes · Runpod Serverless
 
-Previously Platform Developer at E&J Gallo.
 
 [LinkedIn](https://www.linkedin.com/in/ashwinsreedhar) · [Hugging Face](https://huggingface.co/ashwin-sreedhar) · ashwin.sreedhar2003@gmail.com
